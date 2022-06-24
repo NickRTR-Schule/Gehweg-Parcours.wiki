@@ -1,0 +1,1 @@
+©2022 Julian Schumacher, Nick Reutlinger, Adrian Kaunas und Lukas Ott
