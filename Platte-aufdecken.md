@@ -1,0 +1,1 @@
+Möchten Sie eine Platte aufdecken, können Sie mit einem **Linksklick** auf eine Platte drücken. Wird diese Platte nun aufgedeckt, treten Sie entweder in einen Hundehaufen und haben das Spiel verloren, oder sehen wie viele Hundehaufen sich um die aufgedeckte Platte befinden.
