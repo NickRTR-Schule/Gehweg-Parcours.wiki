@@ -1,0 +1,1 @@
+Möchten Sie eine Vermutung auf einer Platte zurücknehmen, so können Sie dies mit einem erneuten **Rechtsklick** auf die Platte tun. Die Flagge verschwindet nun, und Sie können die Platte jetzt aufdecken, falls Sie das möchten.
